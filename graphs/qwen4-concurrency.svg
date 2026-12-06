@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 580" role="img" aria-label="Qwen4-35B-A3B | Aggregate decoding throughput">
+<rect width="1024" height="580" rx="20" fill="#f8fafc"/>
+<rect x="25" y="20" width="974" height="540" rx="14" fill="#ffffff" stroke="#d9e3ef"/>
+<text x="60" y="69" font-size="28" fill="#14263d" font-family="Arial,Helvetica,sans-serif" font-weight="700" text-anchor="start">Qwen4-35B-A3B | Aggregate decoding throughput</text>
+<text x="60" y="103" font-size="15" fill="#556778" font-family="Arial,Helvetica,sans-serif" font-weight="400" text-anchor="start">One B70 • TP1 • 1,024 output tokens per request • 41/41 succeeded</text>
+<line x1="105" x2="969" y1="455.0" y2="455.0" stroke="#e6ebf3" stroke-width="1.4"/>
+<text x="93" y="460.0" font-size="13" fill="#64748b" font-family="Arial,Helvetica,sans-serif" font-weight="400" text-anchor="end">0</text>
+<line x1="105" x2="969" y1="375.0" y2="375.0" stroke="#e6ebf3" stroke-width="1.4"/>
+<text x="93" y="380.0" font-size="13" fill="#64748b" font-family="Arial,Helvetica,sans-serif" font-weight="400" text-anchor="end">250</text>
+<line x1="105" x2="969" y1="295.0" y2="295.0" stroke="#e6ebf3" stroke-width="1.4"/>
+<text x="93" y="300.0" font-size="13" fill="#64748b" font-family="Arial,Helvetica,sans-serif" font-weight="400" text-anchor="end">500</text>
+<line x1="105" x2="969" y1="215.0" y2="215.0" stroke="#e6ebf3" stroke-width="1.4"/>
+<text x="93" y="220.0" font-size="13" fill="#64748b" font-family="Arial,Helvetica,sans-serif" font-weight="400" text-anchor="end">750</text>
+<line x1="105" x2="969" y1="135.0" y2="135.0" stroke="#e6ebf3" stroke-width="1.4"/>
+<text x="93" y="140.0" font-size="13" fill="#64748b" font-family="Arial,Helvetica,sans-serif" font-weight="400" text-anchor="end">1,000</text>
+<rect x="144.7" y="361.9" width="93.3" height="93.1" rx="7" fill="#226aaf"/>
+<text x="191.4" y="350.91200000000003" font-size="15" fill="#21364c" font-family="Arial,Helvetica,sans-serif" font-weight="700" text-anchor="middle">290.9</text>
+<text x="191.4" y="484" font-size="15" fill="#253c55" font-family="Arial,Helvetica,sans-serif" font-weight="600" text-anchor="middle">C1</text>
+<rect x="317.5" y="268.3" width="93.3" height="186.7" rx="7" fill="#226aaf"/>
+<text x="364.2" y="257.2608" font-size="15" fill="#21364c" font-family="Arial,Helvetica,sans-serif" font-weight="700" text-anchor="middle">583.6</text>
+<text x="364.2" y="484" font-size="15" fill="#253c55" font-family="Arial,Helvetica,sans-serif" font-weight="600" text-anchor="middle">C4</text>
+<rect x="490.3" y="211.6" width="93.3" height="243.4" rx="7" fill="#226aaf"/>
+<text x="537.0" y="200.62400000000002" font-size="15" fill="#21364c" font-family="Arial,Helvetica,sans-serif" font-weight="700" text-anchor="middle">760.5</text>
+<text x="537.0" y="484" font-size="15" fill="#253c55" font-family="Arial,Helvetica,sans-serif" font-weight="600" text-anchor="middle">C8</text>
+<rect x="663.1" y="199.3" width="93.3" height="255.7" rx="7" fill="#226aaf"/>
+<text x="709.8000000000002" y="188.2944" font-size="15" fill="#21364c" font-family="Arial,Helvetica,sans-serif" font-weight="700" text-anchor="middle">799.1</text>
+<text x="709.8000000000002" y="484" font-size="15" fill="#253c55" font-family="Arial,Helvetica,sans-serif" font-weight="600" text-anchor="middle">C12</text>
+<rect x="835.9" y="162.8" width="93.3" height="292.2" rx="7" fill="#226aaf"/>
+<text x="882.6000000000001" y="151.78560000000004" font-size="15" fill="#21364c" font-family="Arial,Helvetica,sans-serif" font-weight="700" text-anchor="middle">913.2</text>
+<text x="882.6000000000001" y="484" font-size="15" fill="#253c55" font-family="Arial,Helvetica,sans-serif" font-weight="600" text-anchor="middle">C16</text>
+<text x="60" y="532" font-size="14" fill="#556778" font-family="Arial,Helvetica,sans-serif" font-weight="400" text-anchor="start">Throughput: aggregate generated tok/s</text>
+<text x="60" y="554" font-size="12" fill="#6b7280" font-family="Arial,Helvetica,sans-serif" font-weight="400" text-anchor="start">C16 is total throughput for 16 concurrent clients—not each client&#x27;s speed.</text>
+</svg>

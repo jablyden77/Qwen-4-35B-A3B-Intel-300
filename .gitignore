@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.bin
+*.log
+*.token
+*.key

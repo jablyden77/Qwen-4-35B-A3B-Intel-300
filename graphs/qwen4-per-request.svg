@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 580" role="img" aria-label="Individual request throughput by concurrency">
+<rect width="1024" height="580" rx="20" fill="#f8fafc"/>
+<text x="55" y="64" font-size="27" fill="#14263d" font-family="Arial,Helvetica,sans-serif" font-weight="700" text-anchor="start">Qwen4-35B | Per-request throughput ranges</text>
+<text x="55" y="101" font-size="15" fill="#556778" font-family="Arial,Helvetica,sans-serif" font-weight="400" text-anchor="start">Measured per-client min–max in the C1–C16 wave (not aggregate rate)</text>
+<line x1="105" x2="965" y1="458.0" y2="458.0" stroke="#dfe8f3"/>
+<text x="90" y="463.0" font-size="13" fill="#64748b" font-family="Arial,Helvetica,sans-serif" font-weight="400" text-anchor="end">0</text>
+<line x1="105" x2="965" y1="378.0" y2="378.0" stroke="#dfe8f3"/>
+<text x="90" y="383.0" font-size="13" fill="#64748b" font-family="Arial,Helvetica,sans-serif" font-weight="400" text-anchor="end">80</text>
+<line x1="105" x2="965" y1="298.0" y2="298.0" stroke="#dfe8f3"/>
+<text x="90" y="303.0" font-size="13" fill="#64748b" font-family="Arial,Helvetica,sans-serif" font-weight="400" text-anchor="end">160</text>
+<line x1="105" x2="965" y1="218.0" y2="218.0" stroke="#dfe8f3"/>
+<text x="90" y="223.0" font-size="13" fill="#64748b" font-family="Arial,Helvetica,sans-serif" font-weight="400" text-anchor="end">240</text>
+<line x1="105" x2="965" y1="138.0" y2="138.0" stroke="#dfe8f3"/>
+<text x="90" y="143.0" font-size="13" fill="#64748b" font-family="Arial,Helvetica,sans-serif" font-weight="400" text-anchor="end">320</text>
+<line x1="191.0" x2="191.0" y1="167.02999999999997" y2="167.02999999999997" stroke="#2670b4" stroke-width="9" stroke-linecap="round"/>
+<line x1="169.0" x2="213.0" y1="167.02999999999997" y2="167.02999999999997" stroke="#2670b4" stroke-width="3"/>
+<line x1="169.0" x2="213.0" y1="167.02999999999997" y2="167.02999999999997" stroke="#2670b4" stroke-width="3"/>
+<text x="191.0" y="150.02999999999997" font-size="14" fill="#21364c" font-family="Arial,Helvetica,sans-serif" font-weight="700" text-anchor="middle">291.0–291.0</text>
+<text x="191.0" y="489" font-size="15" fill="#253c55" font-family="Arial,Helvetica,sans-serif" font-weight="600" text-anchor="middle">C1</text>
+<line x1="363.0" x2="363.0" y1="286.11" y2="312.1" stroke="#2670b4" stroke-width="9" stroke-linecap="round"/>
+<line x1="341.0" x2="385.0" y1="312.1" y2="312.1" stroke="#2670b4" stroke-width="3"/>
+<line x1="341.0" x2="385.0" y1="286.11" y2="286.11" stroke="#2670b4" stroke-width="3"/>
+<text x="363.0" y="269.11" font-size="14" fill="#21364c" font-family="Arial,Helvetica,sans-serif" font-weight="700" text-anchor="middle">145.9–171.9</text>
+<text x="363.0" y="489" font-size="15" fill="#253c55" font-family="Arial,Helvetica,sans-serif" font-weight="600" text-anchor="middle">C4</text>
+<line x1="535.0" x2="535.0" y1="342.47" y2="362.92" stroke="#2670b4" stroke-width="9" stroke-linecap="round"/>
+<line x1="513.0" x2="557.0" y1="362.92" y2="362.92" stroke="#2670b4" stroke-width="3"/>
+<line x1="513.0" x2="557.0" y1="342.47" y2="342.47" stroke="#2670b4" stroke-width="3"/>
+<text x="535.0" y="325.47" font-size="14" fill="#21364c" font-family="Arial,Helvetica,sans-serif" font-weight="700" text-anchor="middle">95.1–115.5</text>
+<text x="535.0" y="489" font-size="15" fill="#253c55" font-family="Arial,Helvetica,sans-serif" font-weight="600" text-anchor="middle">C8</text>
+<line x1="707.0" x2="707.0" y1="386.32" y2="391.4" stroke="#2670b4" stroke-width="9" stroke-linecap="round"/>
+<line x1="685.0" x2="729.0" y1="391.4" y2="391.4" stroke="#2670b4" stroke-width="3"/>
+<line x1="685.0" x2="729.0" y1="386.32" y2="386.32" stroke="#2670b4" stroke-width="3"/>
+<text x="707.0" y="369.32" font-size="14" fill="#21364c" font-family="Arial,Helvetica,sans-serif" font-weight="700" text-anchor="middle">66.6–71.7</text>
+<text x="707.0" y="489" font-size="15" fill="#253c55" font-family="Arial,Helvetica,sans-serif" font-weight="600" text-anchor="middle">C12</text>
+<line x1="879.0" x2="879.0" y1="395.56" y2="400.92" stroke="#2670b4" stroke-width="9" stroke-linecap="round"/>
+<line x1="857.0" x2="901.0" y1="400.92" y2="400.92" stroke="#2670b4" stroke-width="3"/>
+<line x1="857.0" x2="901.0" y1="395.56" y2="395.56" stroke="#2670b4" stroke-width="3"/>
+<text x="879.0" y="378.56" font-size="14" fill="#21364c" font-family="Arial,Helvetica,sans-serif" font-weight="700" text-anchor="middle">57.1–62.4</text>
+<text x="879.0" y="489" font-size="15" fill="#253c55" font-family="Arial,Helvetica,sans-serif" font-weight="600" text-anchor="middle">C16</text>
+<text x="55" y="523" font-size="14" fill="#556778" font-family="Arial,Helvetica,sans-serif" font-weight="400" text-anchor="start">Throughput: generated tok/s per individual request</text>
+</svg>

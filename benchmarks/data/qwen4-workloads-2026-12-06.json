@@ -1,0 +1,60 @@
+{
+  "c1_coding_128_512": {
+    "runs": [
+      {
+        "wave": 1,
+        "wall_s": 1.5376,
+        "out": 512,
+        "prompt_tokens": 128,
+        "e2e_tps": 332.98,
+        "finish": "length"
+      },
+      {
+        "wave": 2,
+        "wall_s": 1.7932,
+        "out": 512,
+        "prompt_tokens": 128,
+        "e2e_tps": 285.53,
+        "finish": "length"
+      },
+      {
+        "wave": 3,
+        "wall_s": 1.9389,
+        "out": 512,
+        "prompt_tokens": 128,
+        "e2e_tps": 264.06,
+        "finish": "length"
+      }
+    ],
+    "mean_e2e_tps": 294.19
+  },
+  "c1_prose_128_512": {
+    "runs": [
+      {
+        "wave": 1,
+        "wall_s": 2.2495,
+        "out": 512,
+        "prompt_tokens": 128,
+        "e2e_tps": 227.6,
+        "finish": "length"
+      },
+      {
+        "wave": 2,
+        "wall_s": 2.305,
+        "out": 512,
+        "prompt_tokens": 128,
+        "e2e_tps": 222.13,
+        "finish": "length"
+      },
+      {
+        "wave": 3,
+        "wall_s": 2.244,
+        "out": 512,
+        "prompt_tokens": 128,
+        "e2e_tps": 228.16,
+        "finish": "length"
+      }
+    ],
+    "mean_e2e_tps": 225.96
+  }
+}

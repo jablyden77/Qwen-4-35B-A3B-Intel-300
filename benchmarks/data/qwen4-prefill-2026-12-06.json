@@ -1,0 +1,29 @@
+{
+  "model": "qwen4-35b-a3b-w4a16",
+  "results": [
+    {
+      "target_words": 20000,
+      "actual_prompt_tokens": 20898,
+      "elapsed_seconds": 3.494,
+      "effective_prompt_tokens_per_second": 5981.6,
+      "generated_tokens": 1,
+      "finish_reason": "length"
+    },
+    {
+      "target_words": 50000,
+      "actual_prompt_tokens": 51985,
+      "elapsed_seconds": 8.955,
+      "effective_prompt_tokens_per_second": 5805.1,
+      "generated_tokens": 1,
+      "finish_reason": "length"
+    },
+    {
+      "target_words": 100000,
+      "actual_prompt_tokens": 104075,
+      "elapsed_seconds": 18.635,
+      "effective_prompt_tokens_per_second": 5584.8,
+      "generated_tokens": 1,
+      "finish_reason": "length"
+    }
+  ]
+}

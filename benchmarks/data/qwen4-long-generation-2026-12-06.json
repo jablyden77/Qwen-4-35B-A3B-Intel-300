@@ -1,0 +1,9 @@
+{
+  "date_utc": "2026-12-06T14:33:16.675522+00:00",
+  "input_tokens": 89,
+  "output_tokens": 16384,
+  "elapsed_seconds": 70.01,
+  "end_to_end_output_tok_s": 234.03,
+  "finish_reason": "length",
+  "model": "qwen4-35b-a3b-w4a16"
+}
