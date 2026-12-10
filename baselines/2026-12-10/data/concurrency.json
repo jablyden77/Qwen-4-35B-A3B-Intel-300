@@ -1,0 +1,58 @@
+[
+  {
+    "concurrency_per_gpu": 4,
+    "total_requests": 8,
+    "wall_s": 7.287,
+    "combined_e2e_tps": 1124.19,
+    "errors": [],
+    "nvme_read_mib": 405.96,
+    "cards": [
+      {
+        "endpoint": "GPU0",
+        "successes": 4,
+        "e2e_aggregate_tps": 562.23,
+        "per_request_min_tps": 140.56,
+        "per_request_max_tps": 147.26,
+        "accept_pct": 52.75,
+        "preemptions": 0.0
+      },
+      {
+        "endpoint": "GPU1",
+        "successes": 4,
+        "e2e_aggregate_tps": 567.47,
+        "per_request_min_tps": 141.87,
+        "per_request_max_tps": 156.72,
+        "accept_pct": 54.15,
+        "preemptions": 0.0
+      }
+    ]
+  },
+  {
+    "concurrency_per_gpu": 16,
+    "total_requests": 32,
+    "wall_s": 18.022,
+    "combined_e2e_tps": 1818.25,
+    "errors": [],
+    "nvme_read_mib": 658.76,
+    "cards": [
+      {
+        "endpoint": "GPU0",
+        "successes": 16,
+        "e2e_aggregate_tps": 918.68,
+        "per_request_min_tps": 57.42,
+        "per_request_max_tps": 64.0,
+        "accept_pct": 76.26,
+        "preemptions": 0.0
+      },
+      {
+        "endpoint": "GPU1",
+        "successes": 16,
+        "e2e_aggregate_tps": 909.46,
+        "per_request_min_tps": 56.84,
+        "per_request_max_tps": 63.15,
+        "accept_pct": 74.6,
+        "preemptions": 0.0
+      }
+    ]
+  }
+]

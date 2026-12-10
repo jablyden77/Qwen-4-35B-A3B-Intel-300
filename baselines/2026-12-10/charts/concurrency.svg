@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 427" width="1000" height="427" role="img" aria-label="Concurrent generation">
+<rect width="100%" height="100%" rx="14" fill="#f7f9fc"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#172b43">
+<text x="28" y="38" font-size="23" font-weight="700">Concurrent generation</text>
+<text x="28" y="64" font-size="14" fill="#516479">1024 output tokens per request · aggregate API throughput</text>
+<line x1="266.0" y1="92" x2="266.0" y2="389" stroke="#dbe3ee" stroke-width="1"/>
+<text x="266.0" y="407" font-size="12" text-anchor="middle" fill="#516479">0</text>
+<line x1="414.5" y1="92" x2="414.5" y2="389" stroke="#dbe3ee" stroke-width="1"/>
+<text x="414.5" y="407" font-size="12" text-anchor="middle" fill="#516479">500</text>
+<line x1="563.0" y1="92" x2="563.0" y2="389" stroke="#dbe3ee" stroke-width="1"/>
+<text x="563.0" y="407" font-size="12" text-anchor="middle" fill="#516479">1,000</text>
+<line x1="711.5" y1="92" x2="711.5" y2="389" stroke="#dbe3ee" stroke-width="1"/>
+<text x="711.5" y="407" font-size="12" text-anchor="middle" fill="#516479">1,500</text>
+<line x1="860.0" y1="92" x2="860.0" y2="389" stroke="#dbe3ee" stroke-width="1"/>
+<text x="860.0" y="407" font-size="12" text-anchor="middle" fill="#516479">2,000</text>
+<text x="252" y="121" font-size="14" text-anchor="end">C4 · GPU0</text>
+<rect x="266" y="104" width="166.98" height="25" rx="4" fill="#326ca9"/>
+<text x="442.98" y="121" font-size="13" font-weight="700">562.23</text>
+<text x="252" y="166" font-size="14" text-anchor="end">C4 · GPU1</text>
+<rect x="266" y="149" width="168.54" height="25" rx="4" fill="#15937e"/>
+<text x="444.54" y="166" font-size="13" font-weight="700">567.47</text>
+<text x="252" y="211" font-size="14" text-anchor="end">C8 · dual GPU</text>
+<rect x="266" y="194" width="333.88" height="25" rx="4" fill="#163a62"/>
+<text x="609.88" y="211" font-size="13" font-weight="700">1,124.19</text>
+<text x="252" y="256" font-size="14" text-anchor="end">C16 · GPU0</text>
+<rect x="266" y="239" width="272.85" height="25" rx="4" fill="#326ca9"/>
+<text x="548.85" y="256" font-size="13" font-weight="700">918.68</text>
+<text x="252" y="301" font-size="14" text-anchor="end">C16 · GPU1</text>
+<rect x="266" y="284" width="270.11" height="25" rx="4" fill="#15937e"/>
+<text x="546.11" y="301" font-size="13" font-weight="700">909.46</text>
+<text x="252" y="346" font-size="14" text-anchor="end">C32 · dual GPU</text>
+<rect x="266" y="329" width="540.02" height="25" rx="4" fill="#163a62"/>
+<text x="816.02" y="346" font-size="13" font-weight="700">1,818.25</text>
+<text x="980" y="407" text-anchor="end" font-size="12" fill="#516479">output tok/s</text>
+</g>
+</svg>

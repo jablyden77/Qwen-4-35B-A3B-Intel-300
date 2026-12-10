@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 562" width="1000" height="562" role="img" aria-label="Isolated cold-prefix prefill">
+<rect width="100%" height="100%" rx="14" fill="#f7f9fc"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#172b43">
+<text x="28" y="38" font-size="23" font-weight="700">Isolated cold-prefix prefill</text>
+<text x="28" y="64" font-size="14" fill="#516479">GPU0 tested first at each size · OS file cache not flushed</text>
+<line x1="266.0" y1="92" x2="266.0" y2="524" stroke="#dbe3ee" stroke-width="1"/>
+<text x="266.0" y="542" font-size="12" text-anchor="middle" fill="#516479">0</text>
+<line x1="414.5" y1="92" x2="414.5" y2="524" stroke="#dbe3ee" stroke-width="1"/>
+<text x="414.5" y="542" font-size="12" text-anchor="middle" fill="#516479">1,750</text>
+<line x1="563.0" y1="92" x2="563.0" y2="524" stroke="#dbe3ee" stroke-width="1"/>
+<text x="563.0" y="542" font-size="12" text-anchor="middle" fill="#516479">3,500</text>
+<line x1="711.5" y1="92" x2="711.5" y2="524" stroke="#dbe3ee" stroke-width="1"/>
+<text x="711.5" y="542" font-size="12" text-anchor="middle" fill="#516479">5,250</text>
+<line x1="860.0" y1="92" x2="860.0" y2="524" stroke="#dbe3ee" stroke-width="1"/>
+<text x="860.0" y="542" font-size="12" text-anchor="middle" fill="#516479">7,000</text>
+<text x="252" y="121" font-size="14" text-anchor="end">20K · Dec 6 GPU1</text>
+<rect x="266" y="104" width="509.14" height="25" rx="4" fill="#8190a4"/>
+<text x="785.14" y="121" font-size="13" font-weight="700">6,000.00</text>
+<text x="252" y="166" font-size="14" text-anchor="end">20K · GPU0</text>
+<rect x="266" y="149" width="429.51" height="25" rx="4" fill="#326ca9"/>
+<text x="705.51" y="166" font-size="13" font-weight="700">5,061.60</text>
+<text x="252" y="211" font-size="14" text-anchor="end">20K · GPU1</text>
+<rect x="266" y="194" width="508.73" height="25" rx="4" fill="#15937e"/>
+<text x="784.73" y="211" font-size="13" font-weight="700">5,995.10</text>
+<text x="252" y="256" font-size="14" text-anchor="end">50K · Dec 6 GPU1</text>
+<rect x="266" y="239" width="496.58" height="25" rx="4" fill="#8190a4"/>
+<text x="772.58" y="256" font-size="13" font-weight="700">5,851.90</text>
+<text x="252" y="301" font-size="14" text-anchor="end">50K · GPU0</text>
+<rect x="266" y="284" width="447.55" height="25" rx="4" fill="#326ca9"/>
+<text x="723.55" y="301" font-size="13" font-weight="700">5,274.10</text>
+<text x="252" y="346" font-size="14" text-anchor="end">50K · GPU1</text>
+<rect x="266" y="329" width="495.19" height="25" rx="4" fill="#15937e"/>
+<text x="771.19" y="346" font-size="13" font-weight="700">5,835.60</text>
+<text x="252" y="391" font-size="14" text-anchor="end">100K · Dec 6 GPU1</text>
+<rect x="266" y="374" width="476.23" height="25" rx="4" fill="#8190a4"/>
+<text x="752.23" y="391" font-size="13" font-weight="700">5,612.10</text>
+<text x="252" y="436" font-size="14" text-anchor="end">100K · GPU0</text>
+<rect x="266" y="419" width="454.29" height="25" rx="4" fill="#326ca9"/>
+<text x="730.29" y="436" font-size="13" font-weight="700">5,353.60</text>
+<text x="252" y="481" font-size="14" text-anchor="end">100K · GPU1</text>
+<rect x="266" y="464" width="476.08" height="25" rx="4" fill="#15937e"/>
+<text x="752.08" y="481" font-size="13" font-weight="700">5,610.40</text>
+<text x="980" y="542" text-anchor="end" font-size="12" fill="#516479">prompt tok/s</text>
+</g>
+</svg>

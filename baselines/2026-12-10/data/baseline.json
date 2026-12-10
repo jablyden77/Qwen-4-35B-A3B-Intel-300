@@ -1,0 +1,94 @@
+{
+  "frozen_at_utc": "2026-12-10T13:27:00.984666+00:00",
+  "model": "qwen4-35b-a3b-w4a16",
+  "engine_commit": "326ce187adb038fbd6e7f8bbc73c0d32396f0747",
+  "image_id": "sha256:f3406e1aab52a66e8bf624e84dd8778c72f8438e25e30c7a48638067fdd2c7bd",
+  "checkpoint_revision": "52ea655bf0210a328e9f3c46fddcbbf1123c04f8",
+  "drafter_revision": "cb9d9b21871526620506c9a6fb4d3f5ffff1bdc7",
+  "identical_settings": true,
+  "recipe": {
+    "MODEL": "/model",
+    "XEN_SLOTS": "16",
+    "XEN_RESERVE": "1.6",
+    "XEN_KV_POOL_TOKENS": "794880",
+    "XEN_PREFIX_CACHE_GIB": "8",
+    "CARD": "0",
+    "DRAFTER": "/drafter",
+    "XEN_VISION": "1",
+    "XEN_PREFILL_CHUNK": "4096",
+    "XEN_CONTEXT": "131072",
+    "XEN_PLE_RESIDENT": "0",
+    "XEN_OTHER_CONTAINERS_OK": "1",
+    "XEN_SERVED_NAME": "qwen4-35b-a3b-w4a16",
+    "XEN_EFFORT_RAISE": "0",
+    "XEN_ONEAPI": "/opt/intel/oneapi/2026.2",
+    "NEO_DIR": "<operator-selected unpacked driver directory>"
+  },
+  "models": [
+    {
+      "id": "qwen4-35b-a3b-w4a16",
+      "object": "model",
+      "created": 1796909220,
+      "owned_by": "xenithium",
+      "root": "qwen4-35b-a3b-w4a16",
+      "parent": null,
+      "max_model_len": 131072,
+      "slots": 16,
+      "kv_layout": "pool",
+      "kv_pool_tokens": 794880,
+      "tensor_parallel": 1,
+      "devices": [
+        {
+          "name": "Intel(R) Arc(TM) Pro B70 Graphics",
+          "memory_bytes": 33557450752,
+          "memory_gb": 32,
+          "pci": "0000:03:00.0",
+          "driver": "1.18.40734+8"
+        }
+      ],
+      "build": "326ce187",
+      "oneapi": "2026.2.0",
+      "drafter": "dflash2",
+      "machine": {
+        "os": "Ubuntu 26.04 LTS",
+        "kernel": "7.0.0-42-generic",
+        "cpu": "AMD Ryzen 9 9900X 12-Core Processor",
+        "cpu_threads": 24,
+        "memory_gib": 59
+      }
+    },
+    {
+      "id": "qwen4-35b-a3b-w4a16",
+      "object": "model",
+      "created": 1796909220,
+      "owned_by": "xenithium",
+      "root": "qwen4-35b-a3b-w4a16",
+      "parent": null,
+      "max_model_len": 131072,
+      "slots": 16,
+      "kv_layout": "pool",
+      "kv_pool_tokens": 794880,
+      "tensor_parallel": 1,
+      "devices": [
+        {
+          "name": "Intel(R) Arc(TM) Pro B70 Graphics",
+          "memory_bytes": 33557450752,
+          "memory_gb": 32,
+          "pci": "0000:08:00.0",
+          "driver": "1.18.40734+8"
+        }
+      ],
+      "build": "326ce187",
+      "oneapi": "2026.2.0",
+      "drafter": "dflash2",
+      "machine": {
+        "os": "Ubuntu 26.04 LTS",
+        "kernel": "7.0.0-42-generic",
+        "cpu": "AMD Ryzen 9 9900X 12-Core Processor",
+        "cpu_threads": 24,
+        "memory_gib": 59
+      }
+    }
+  ],
+  "status": "owner-approved production baseline"
+}

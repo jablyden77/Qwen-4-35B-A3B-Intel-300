@@ -1,0 +1,30 @@
+workload,gpu,metric,value
+C1 coding,GPU0,e2e_output_tok_s,273.18
+C1 coding,GPU0,decode_tok_s,279.31
+C1 prose,GPU0,e2e_output_tok_s,220.57
+C1 prose,GPU0,decode_tok_s,223.78
+C1 coding,GPU1,e2e_output_tok_s,280.26
+C1 coding,GPU1,decode_tok_s,287.0
+C1 prose,GPU1,e2e_output_tok_s,221.93
+C1 prose,GPU1,decode_tok_s,225.41
+C4,GPU0,aggregate_output_tok_s,562.23
+C4,GPU1,aggregate_output_tok_s,567.47
+C8,Combined,aggregate_output_tok_s,1124.19
+C16,GPU0,aggregate_output_tok_s,918.68
+C16,GPU1,aggregate_output_tok_s,909.46
+C32,Combined,aggregate_output_tok_s,1818.25
+isolated 20000 words,GPU0,effective_prompt_tok_s,5061.6
+isolated 20000 words,GPU1,effective_prompt_tok_s,5995.1
+isolated 50000 words,GPU0,effective_prompt_tok_s,5274.1
+isolated 50000 words,GPU1,effective_prompt_tok_s,5835.6
+isolated 100000 words,GPU0,effective_prompt_tok_s,5353.6
+isolated 100000 words,GPU1,effective_prompt_tok_s,5610.4
+simultaneous 20000 words,GPU0,effective_prompt_tok_s,5915.9
+simultaneous 20000 words,GPU1,effective_prompt_tok_s,5996.9
+simultaneous 20000 words,Combined,aggregate_prompt_tok_s,11826.1
+simultaneous 50000 words,GPU0,effective_prompt_tok_s,5742.6
+simultaneous 50000 words,GPU1,effective_prompt_tok_s,5815.3
+simultaneous 50000 words,Combined,aggregate_prompt_tok_s,11480.4
+simultaneous 100000 words,GPU0,effective_prompt_tok_s,5509.1
+simultaneous 100000 words,GPU1,effective_prompt_tok_s,5588.5
+simultaneous 100000 words,Combined,aggregate_prompt_tok_s,11013.7
